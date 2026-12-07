@@ -1,4 +1,4 @@
-baseURL = "https://khangtruong1006.github.io/fcaj-internship-report/"
+baseURL = "https://localhost:1313"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
