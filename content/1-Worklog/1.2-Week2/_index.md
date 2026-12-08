@@ -38,7 +38,7 @@ pre: " <b> 1.2. </b> "
 
 * Understand EC2 Fundamentals:
   * **Definition**: An AWS service provides on-demand and scalable computing capacity with 
-  * Bruv 2
+  * Bruv 3
 *
 
 ### Week 2 Screenshots
