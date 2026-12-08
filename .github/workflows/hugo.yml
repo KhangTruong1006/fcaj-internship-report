@@ -46,7 +46,9 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
+      - name: Wait for artifact availability
+        run: 60 
+        
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v4
