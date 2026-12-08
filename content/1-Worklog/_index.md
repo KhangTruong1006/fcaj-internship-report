@@ -9,7 +9,7 @@ pre: " <b> 1. </b> "
 
 **Week 1:** [Learn the goals of AWS and execute labs of IAM and Budget](1.1-week1/)
 
-**Week 2:** [Doing task A...](1.2-week2/)
+**Week 2:** [Learn AWS VPC and EC2, execute VPC labs, and participate AWS event](1.2-week2/)
 
 **Week 3:** [Doing task B...](1.3-week3/)
 
