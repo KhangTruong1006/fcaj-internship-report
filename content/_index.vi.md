@@ -1,13 +1,13 @@
 ---
 title: "Báo cáo thực tập"
-date: 2024-01-01
+date: 2026-10-19
 weight: 1
 chapter: false
 ---
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Truong Nhat Khang
+&emsp; **Họ và tên:** Trương Nhật Khang
 
 &emsp; **Số điện thoại:** 0773981019
 
@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 19/10/2026 đến ngày xx/12/2026
+&emsp; **Thời gian thực tập:** Từ ngày 19/10/2026 đến ngày 30/12/2026
 
 ![Ảnh đại diện của bạn](/images/avatar.png)
 
