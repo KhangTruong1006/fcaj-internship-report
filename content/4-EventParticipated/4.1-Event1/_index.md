@@ -10,6 +10,7 @@ pre: " <b> 4.1. </b> "
 
 ### Event Objectives
 
+Test
 - Share best practices in modern application design
 - Introduce Domain-Driven Design (DDD) and event-driven architecture
 - Provide guidance on selecting the right compute services
