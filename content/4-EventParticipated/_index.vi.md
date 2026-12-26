@@ -25,9 +25,9 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 
 ### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** FCAJ Student Community Day
+&emsp;**Tên sự kiện:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
 
-&emsp;**Thời gian:** 09:00 ngày 21/11/2026
+&emsp;**Thời gian:** 09:00 ngày 05/12/2026
 
 &emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
@@ -35,9 +35,9 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 
 ### [Event 3](4.3-Event3/)
-&emsp;**Tên sự kiện:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
+&emsp;**Tên sự kiện:** FCAJ Student Community Day
 
-&emsp;**Thời gian:** 09:00 ngày 05/12/2026
+&emsp;**Thời gian:** 09:00 ngày 21/11/2026
 
 &emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 

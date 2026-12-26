@@ -23,9 +23,9 @@ During my internship, I participated in three events. Each one was a memorable e
 ---
 
 ### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** FCAJ Student Community Day
+&emsp;**Event Name:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
 
-&emsp;**Date & Time:** 09:00, November 21, 2026  
+&emsp;**Date & Time:** 09:00, December 05, 2026  
 
 &emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
 
@@ -34,9 +34,9 @@ During my internship, I participated in three events. Each one was a memorable e
 ---
 
 ### [Event 3](4.3-Event3/)  
-&emsp;**Event Name:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
+&emsp;**Event Name:** FCAJ Student Community Day
 
-&emsp;**Date & Time:** 09:00, December 05, 2026  
+&emsp;**Date & Time:** 09:00, November 21, 2026  
 
 &emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
 
