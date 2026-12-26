@@ -10,7 +10,7 @@ pre: " <b> 4.2. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
 {{% /notice %}}
 
-# Summary Report: “FCAJ Student Community Day”
+# Summary Report: “AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City”
 
 ### Event Objectives
 

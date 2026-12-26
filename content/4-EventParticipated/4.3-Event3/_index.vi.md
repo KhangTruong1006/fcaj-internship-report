@@ -1,13 +1,13 @@
 ---
-title: "Event 2"
+title: "Event 3"
 date: 2024-01-01
 weight: 1
 chapter: false
-pre: " <b> 4.2. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
 
-# Bài thu hoạch “AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City”
+# Bài thu hoạch “FCAJ Student Community Day"
 
 ### Mục Đích Của Sự Kiện
 

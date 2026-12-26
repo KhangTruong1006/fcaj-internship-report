@@ -10,7 +10,7 @@ pre: " <b> 4.2. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-# Bài thu hoạch “FCAJ Student Community Day”
+# Bài thu hoạch “AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City”
 
 ### Mục Đích Của Sự Kiện
 
