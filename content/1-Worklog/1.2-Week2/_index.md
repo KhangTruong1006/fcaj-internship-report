@@ -37,13 +37,35 @@ pre: " <b> 1.2. </b> "
     * `Resource Map`: Visualize the traffic route between subnets and the Internet
 
 * Understand EC2 Fundamentals:
-  * **Definition**: An AWS service provides on-demand and scalable computing capacity with 
-  * Bruv 3
-*
+  * **Definition**: An AWS service provides on-demand and scalable computing capacity, which customers can deploy a virtual server without investing in traditional hardware.
+  * **Instance Type**: A selection of options that determines virtual server's hardware configurations. An instance type defines these attributes:
+    * `Compute`: CPU options, such as `Intel` and `AMD`
+    * `Memory`: RAM allocation
+    * `Storage`: Local instance store volume and performance
+    * `Network Performance`: Bandwidth capabilities.
+  * **Security and Access Management**: EC2 has multiple security mechanisms (`Key pairs`, `Security Group`, `IAM Roles`, `Network ACLs`)
+  * **Key Features**:
+    * Auto scaling both horizontally and vertically
+    * Multiple Network Configuration Options 
+    * High Availability
+    * Flexible Resource Management
+    * Various Monitoring and Protection Options
+* Successfully set up basic VPC and connect it to a simple EC2 instance
+* Understand how to connect to an EC2 instance from a personal pc
+* Understand how to launch, connect, and customize Linux and Window EC2 Instance
+* Learn more strategies to choose suitable AWS services after the event
+
+{{% notice warning %}} 
+⚠️ **Note:** Add more screenshots
+{{% /notice %}}
 
 ### Week 2 Screenshots
-#### Task 1
+#### Prepare the first VPC
+![First VPC](/images/1-Worklog/1.2-Week2/VPC_Lab-First_VPC.png)
 
-### Goals for Week 2:
+![Connect to VPC using MobaXterm](/images/1-Worklog/1.2-Week2/VPC_Lab-Connect_to_VPC.png)
+
+### Goals for Week 3:
 * Execute labs of AWS `Elastic Compute Cloud (EC2)`
 * Learn and execute labs of AWS `Relational Database Service (RDS)`
+* Planning for the workshop project with other team members
