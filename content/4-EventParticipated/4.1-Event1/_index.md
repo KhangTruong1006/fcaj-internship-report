@@ -10,7 +10,6 @@ pre: " <b> 4.1. </b> "
 
 ### Event Objectives
 
-Test
 - Share best practices in modern application design
 - Introduce Domain-Driven Design (DDD) and event-driven architecture
 - Provide guidance on selecting the right compute services
@@ -18,10 +17,12 @@ Test
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
-
+- **Thinh Nguyen** – STYUL Solutions
+- **Henry Duc Bui** – CloudThinker
+- **Hung Tran** – NAB
+- **Dao Luong** – FCAJ
+- **Khang Duong** – FCAJ
+- **Tuan Tran** – FCAJ
 ### Key Highlights
 
 #### Identifying the drawbacks of legacy application architecture
