@@ -28,8 +28,8 @@ pre: " <b> 1.2. </b> "
   * **Definition**: A service to provision a logically isolated AWS cloud section and launch AWS resources in a defined virtual network with specific configurations
   * **Network Component**: 
     * `Subnet`: A segment of `IP` Address range within a `VPC`, defined by a CIDR block, such as `10.0.1.0/24`.
-    * `Route Table`: A critical VPC component to direct traffic, based on a set of rules.
-    * `Internet Gateway` (IGW): An essential component to allow resources commincating with the Internet.
+    * `Route Table`: A critical VPC component to direct traffic, based on a set of configured rules.
+    * `Internet Gateway` (IGW): An essential component to allow resources communicating with the Internet.
     * `NAT Gateway`: An AWS-managed service to let resources in private subnets connect to the Internet.
   * **Firewall**:
     * `Security Group`: A virtual firewall runs at the instance level and allows users to configure inbound-and-outbound traffic rules.
@@ -46,18 +46,15 @@ pre: " <b> 1.2. </b> "
   * **Security and Access Management**: EC2 has multiple security mechanisms (`Key pairs`, `Security Group`, `IAM Roles`, `Network ACLs`)
   * **Key Features**:
     * Auto scaling both horizontally and vertically
-    * Multiple Network Configuration Options 
-    * High Availability
-    * Flexible Resource Management
-    * Various Monitoring and Protection Options
+    * Multiple network configuration options 
+    * High availability
+    * Flexible resource management
+    * Various monitoring and protection options
+
 * Successfully set up basic VPC and connect it to a simple EC2 instance
 * Understand how to connect to an EC2 instance from a personal pc
 * Succesfully connect to an EC2 private instance
 * Learn more strategies to choose suitable AWS services after the event
-
-{{% notice warning %}} 
-⚠️ **Note:** Add more screenshots
-{{% /notice %}}
 
 ### Week 2 Screenshots
 #### First VPC Preparation
