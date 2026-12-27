@@ -52,7 +52,7 @@ pre: " <b> 1.2. </b> "
     * Various Monitoring and Protection Options
 * Successfully set up basic VPC and connect it to a simple EC2 instance
 * Understand how to connect to an EC2 instance from a personal pc
-* Understand how to launch, connect, and customize Linux and Window EC2 Instance
+* Succesfully connect to an EC2 private instance
 * Learn more strategies to choose suitable AWS services after the event
 
 {{% notice warning %}} 
@@ -60,10 +60,38 @@ pre: " <b> 1.2. </b> "
 {{% /notice %}}
 
 ### Week 2 Screenshots
-#### Prepare the first VPC
+#### First VPC Preparation
+* Create first VPC <br>
 ![First VPC](/images/1-Worklog/1.2-Week2/VPC_Lab-First_VPC.png)
 
-![Connect to VPC using MobaXterm](/images/1-Worklog/1.2-Week2/VPC_Lab-Connect_to_VPC.png)
+* VPC Subnets <br>
+![First VPC Subnets](/images/1-Worklog/1.2-Week2/VPC_Lab-Subnets.png)
+
+#### Deploy Amazon EC2 Instance
+* Deploy EC2 instances <br>
+![EC2 Instances](/images/1-Worklog/1.2-Week2/VPC_Lab-EC2_Instances.png)
+
+* Establish connection to EC2 private instance <br>
+![Connect to an EC2 Private Instance via MobaXterm](/images/1-Worklog/1.2-Week2/VPC_Lab-Connect_To_EC2.png)
+
+* Ping google.com from private instance after calibarting NAT gateway<br>
+![Ping Google.com from private instance](/images/1-Worklog/1.2-Week2/VPC_Lab-Ping_Google.png)
+
+* Create CloudWatch to monitor NAT Gateway packets drops <br>
+![Create CloudWatch to monitor NAT Gateway](/images/1-Worklog/1.2-Week2/VPC_LAB-NAT_Alarm.png)
+
+* Create VPC flowlogs for rejected connections <br>
+![Create VPC flowlogs for rejected connections](/images/1-Worklog/1.2-Week2/VPC_Lab-Flowlogs.png)
+
+#### Setting up site-to-site VPN Connection
+* VPC for VPN<br>
+![Create VPC for VPN](/images/1-Worklog/1.2-Week2/VPC_Lab-ASG_VPN.png)
+
+* Customer Gateway <br>
+![Create Customer Gateway](/images/1-Worklog/1.2-Week2/VPC_Lab-Customer_Gateway.png)
+
+* VPN connection <br>
+![Create VPN connection](/images/1-Worklog/1.2-Week2/VPC_Lab-VPN_Connection.png)
 
 ### Goals for Week 3:
 * Execute labs of AWS `Elastic Compute Cloud (EC2)`
