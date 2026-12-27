@@ -11,7 +11,7 @@ pre: " <b> 1. </b> "
 
 **Week 2:** [Learn AWS VPC and EC2, execute VPC labs, and participate AWS event](1.2-week2/)
 
-**Week 3:** [Doing task B...](1.3-week3/)
+**Week 3:** [Execute AWS EC2 labs, Learn and execute labs of AWS RDS, and plan the workshop project](1.3-week3/)
 
 **Week 4:** [Doing task C...](1.4-week4/)
 
