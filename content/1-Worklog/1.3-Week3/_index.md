@@ -12,17 +12,23 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Execute labs of AWS EC2
+* Learn and Execute labs of AWS RDS
+* Discuss and brainstorm ideas for the workshop product with other team member
+* Plan and assign project tasks to team members.
+
+{{% notice warning %}} 
+⚠️ **Note:** Remember to fix
+{{% /notice %}}
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 1   | Execute hands-on labs of EC2: <ul><li>Launch Window and Linux instances</li> <li> Study basic EC2 console actions </ul>  | 11/03/2026 | 11/03/2026 | [Launch Microsoft Windows Server 2025 Instance](https://000004.awsfcaj.com/3-launchwindowsinstance/) <br> [Launch Amazon Linux Instance](https://000004.awsfcaj.com/4-launchlinuxinstance/) <br>  [Amazon EC2 Basic](https://000004.awsfcaj.com/5-amazonec2basic/) <br> [Deploying an AWS User Management Application on Amazon Linux 2023](https://000004.awsfcaj.com/6-awsfcjmanagement-linux/) <br> [Deploying Node.js Applications on Amazon EC2 Windows](https://000004.awsfcaj.com/7-awsfcjmanagement-windows/) <br> |
+| 2   | Study AWS RDS fundamentals | 11/04/2026 | 11/04/2026      | [Amazon Relational Database Service (Amazon RDS)](https://000005.awsfcaj.com/) |
+| 3   | Execute RDS Labs | 11/05/2026 | 11/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 4   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 11/06/2026 | 11/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 5   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume  | 11/07/2026 | 11/07/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
 ### Week 3 Achievements:
