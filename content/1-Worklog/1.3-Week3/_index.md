@@ -55,3 +55,5 @@ pre: " <b> 1.3. </b> "
 
 * Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
 * ...
+
+* Understand how to launch, connect, and customize Linux and Window EC2 Instance
