@@ -73,9 +73,9 @@ Luồng hoạt động:<br>
 
 ### Minh họa
 
-![CloudFront Hit](/images/3-Blogs/blog-2.1.png)
+![CloudFront Hit](/images/3-Blogs/Blog-2.1.png)
 
-![CloudFront Miss](/images/3-Blogs/blog-2.2.png)
+![CloudFront Miss](/images/3-Blogs/Blog-2.2.png)
 
 ### Bài blog
 https://www.facebook.com/groups/awsstudygroupfcj/posts/2381360039295621
