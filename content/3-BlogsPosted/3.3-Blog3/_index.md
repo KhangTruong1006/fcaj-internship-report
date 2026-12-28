@@ -29,3 +29,19 @@ This feature is especially useful when you have many applications running on the
 ...Link...
 
 ...Guide...
+
+### References
+[Changing the origin using CloudFront Functions](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/helper-functions-origin-modification.html) </br>
+[Managed prefix list of CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/LocationsOfEdgeServers.html)</br>
+[AWS Shield Standard](https://aws.amazon.com/shield/features/)</br>
+
+### Images
+
+![Luồng kết nối game qua CloudFront](/images/3-Blogs/Blog-3.1.png)
+
+![So sánh nối thẳng và nối qua CloudFront](/images/3-Blogs/Blog-3.2.png)
+
+![Mô hình phòng thủ đề xuất](/images/3-Blogs/Blog-3.3.png)
+
+### Posted Blog
+https://www.facebook.com/groups/awsstudygroupfcj/permalink/2385702188861406/
