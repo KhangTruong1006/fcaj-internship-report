@@ -75,9 +75,9 @@ This is also a foundational step toward building a Multiplayer Web Game using AW
 
 ### Images
 
-![CloudFront Hit](/images/3-Blogs/blog-2.1.png)
+![CloudFront Hit](/images/3-Blogs/Blog-2.1.png)
 
-![CloudFront Miss](/images/3-Blogs/blog-2.2.png)
+![CloudFront Miss](/images/3-Blogs/Blog-2.2.png)s
 
 
 ### Posted Blog
