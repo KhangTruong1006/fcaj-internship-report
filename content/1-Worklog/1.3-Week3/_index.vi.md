@@ -5,10 +5,10 @@ weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+{{% notice warning %}} 
+⚠️ **Note:** Nhớ kiểm tra
+{{% /notice %}}
 
 ### Mục tiêu tuần 3:
 
@@ -19,43 +19,48 @@ pre: " <b> 1.3. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 03/11/2026   | 03/11/2026      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 04/11/2026   | 04/11/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 05/11/2026   | 05/11/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 06/11/2026   | 06/11/2026     | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 07/11/2026   | 07/11/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   |Làm bài lab của EC2: <ul><li> Khởi tạo `Window` EC2 instance</li> <li> Khởi tạo `Linux` EC2 instance</li> <li> Tìm hiểu các chức năng điều khiển cơ bản của EC2</li> <li>Khỏi tạo User Management Application trên Linux instance </li> <li>Cài đặt Node.js trên Windows instance </li> </ul> | 03/11/2026   | 03/11/2026  | [Khởi tạo Microsoft Windows Server 2025 Instance](https://000004.awsfcaj.com/3-launchwindowsinstance/) <br> [Khởi tạo Amazon Linux Instance](https://000004.awsfcaj.com/4-launchlinuxinstance/) <br>  [Amazon EC2 Cơ bản](https://000004.awsfcaj.com/5-amazonec2basic/) <br> [Khởi tạo an AWS User Management Application trên Amazon Linux 2023](https://000004.awsfcaj.com/6-awsfcjmanagement-linux/) <br> [Cài đặt Node.js Applications trên Amazon EC2 Windows](https://000004.awsfcaj.com/7-awsfcjmanagement-windows/) <br>|
+| 3   | Tiềm hiểu về AWS RDS | 04/11/2026   | 04/11/2026      |[Amazon Relational Database Service (Amazon RDS)](https://000005.awsfcaj.com/) |
+| 4   | - Làm RDS lab: <ul><li> Tạo `VPC`, `Security Group`, and `Subnet group` cho database</li> <li>Tạo database và EC2 instances</li> <li>Kết nối vào `RDS` thông qua `EC2` instance và khỏi tạo ứng dụng </li></ul> | 05/11/2026   | 05/11/2026      | [RDS Prequistic](https://000005.awsfcaj.com/2-prerequiste/) [Create RDS database instance](https://000005.awsfcaj.com/3-create-rds/) [Launch EC2 Instance](https://000005.awsfcaj.com/4-create-ec2/) [Application Deployment](https://000005.awsfcaj.com/5-deploy-app/)|
+| 5   | Họp và bàn luận về ý tưởng workshop với các thành viên nhóm còn lại| 06/11/2026   | 06/11/2026     |  |
+| 6   | Lập kế hoạch cho dự án workshop: <ul><li>Những dịch vụ AWS sẽ dùng trong workshop</li><li> Những tính năng chính sẽ có trong dự án </li> <li>Workshop MVP</li><li>Thời gian và mốc tiến độ cho từng quá trình phát triển</li></ul>   | 07/11/2026   | 07/11/2026      | |
 
 
 ### Kết quả đạt được tuần 3:
+* Hiểu cách khởi chạy các instance EC2
+* Hiểu cách quản lý và kiểm soát một instance EC2, chẳng hạn như thay đổi loại instance (instance type) thông qua AWS Console
+* Hiểu rằng AMI giúp giảm bớt các thao tác thủ công khi cần sao chép một instance
+* Kết nối thành công với các instance EC2 thông qua terminal trên máy tính cá nhân hoặc Remote Desktop Protocol (RDP)
+* Thực hiện thành công các thao tác trên instance EC2 để tải tài nguyên về instance đó
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hiểu các mục tiêu chính của AWS RDS:
+  * **Định nghĩa**: Một dịch vụ của AWS cho phép khách hàng triển khai và quản lý các cơ sở dữ liệu quan hệ, phù hợp với các yêu cầu lưu trữ dữ liệu có cấu trúc và dữ liệu quan hệ. 
+  * **Các hệ thống được hỗ trợ:**
+    * Amazon Aurora
+    * MySQL
+    * MariaDB
+    * Oracle
+    * SQL Server
+    * PostgreSQL
+* **Các tính năng chính:**
+  * Nhiều tùy chọn lưu trữ (ví dụ: `General Purpose SSD (gp3/gp2)`, `Provisioned IOPS SSD (io1/io2)`)
+  * Tính sẵn sàng cao và khả năng phục hồi sau thảm họa
+  * Các tính năng bảo mật đa dạng (ví dụ: mã hóa dữ liệu lưu trữ - `Encryption at rest` hoặc mã hóa qua `SSL/TLS`)
+  * Khả năng mở rộng linh hoạt
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Tất cả các thành viên trong nhóm đều thống nhất phát triển một trò chơi đấm bốc trực tuyến đơn giản trên nền tảng web với đồ họa 2D.
+* Các cơ chế/hệ thống cốt lõi đã được thống nhất bao gồm:
+  * `Tấn công`: Các đòn đấm nhẹ, trung bình, và mạnh.
+  * `Phòng thủ`: né và đỡ đòn.
+  * `Di chuyển`: Tốc độ thay đổi tùy thuộc vào việc nhân vật đang ở trạng thái tấn công hay phòng thủ.
+  * `Máu (Health)`: Người chơi gây sát thương lên đối thủ, và lượng máu không thể tự hồi phục.
+  * `Thể lực (Stamina)`: Tiêu hao tùy theo loại đòn tấn công và tự hồi phục sau một khoảng thời gian nhất định.
+  * `Bộ đếm thời gian (Timer)`: Mỗi trận đấu kéo dài đúng 1 phút 30 giây.
+  * `Menu`: Người chơi có thể tham gia hoặc rời khỏi trận đấu thông qua các nút bấm.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Cả nhóm thống nhất hoàn thành phiên bản sản phẩm khả thi tối thiểu (MVP) trong vòng bảy tuần.
+* Được phân công nhiệm vụ phát triển các cơ chế cốt lỗi của trò chơi.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
 
 ### Ảnh chụp tuần 3
 #### EC2 Lab
@@ -77,13 +82,11 @@ pre: " <b> 1.3. </b> "
 * Kết nối vào Windows AMI Instance thông qua RDP <br>
 ![Kết nối vào Windows AMI Instance thông qua RDP](/images/1-Worklog/1.3-Week3/EC2-Lab-Windows_Server_AMI.png)
 
-
-#### RDS Labs
-
-
 {{% notice warning %}} 
 ⚠️ **Note:** Add RDS screenshots and detail Goals for next four sweeks
 {{% /notice %}}
+#### RDS Labs
 
-### Goals for Week 4:
+
+### Mục tiêu tuần 4:
 * Develop workshop
