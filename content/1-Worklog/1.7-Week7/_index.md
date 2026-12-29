@@ -76,10 +76,10 @@ pre: " <b> 1.7. </b> "
 
 
 #### S3 Versioning
-* Update new Index.html<br>
-![Upload new Index.html](/images/1-Worklog/1.7-Week7/S3_Lab-S3_New_Version.png)
+* Update new index.html<br>
+![Upload new index.html](/images/1-Worklog/1.7-Week7/S3_Lab-S3_New_Version.png)
 
-* Show Index.html versions<br>
+* Show index.html versions<br>
 ![Show versions](/images/1-Worklog/1.7-Week7/S3_Lab-Show_Versions.png)
 
 * New title version<br>
