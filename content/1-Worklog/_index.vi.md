@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 
 **Tuần 2:** [Tìm hiểu về VPC và EC2, làm lab của VPC, và tham gia sự kiện AWS](1.2-week2/)
 
-**Tuần 3:** [Làm công việc B...](1.3-week3/)
+**Tuần 3:** [Làm lab EC2, tìm hiểu và thực hành lab RDS, và lên kế hoạch cho dự án workshop](1.3-week3/)
 
 **Tuần 4:** [Làm công việc C...](1.4-week4/)
 
