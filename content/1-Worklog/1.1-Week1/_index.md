@@ -31,7 +31,7 @@ pre: " <b> 1.1. </b> "
   * **Cloud**: On-demand distribution of IT resources via the Internet, with the model of pay-as-you-go.
   * **Global Infrastructure**: Servers distributed into geographic hierarchy
     * `Region`: A geographic area (e.g. `ap-southeast-2 – Sydney`), and each has at least three AZs
-    * `Availability Zone (AZ)`: Contains one or more within that AZ
+    * `Availability Zone (AZ)`: Contains one or more servers within that AZ
     * `Edge Location`: Provide AWS Services at lowest, possible latency (e.g `CDN CloudFront caching`)
 * Understand the difference between IAM terminologies:
   * `IAM User`: Individual user/account with permanent credentials
