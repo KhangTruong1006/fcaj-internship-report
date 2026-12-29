@@ -23,19 +23,31 @@ pre: " <b> 1.1. </b> "
 
 
 ### Kết quả đạt được tuần 1:
-{{% notice warning %}} 
-⚠️ **Note:** nhớ thêm
-{{% /notice %}}
 
 * Tạo thành công tài khoản AWS miễn phí
 * Quen với bảng điều khiển của AWS
 * Hiểu những lý thuyết cơ bản của AWS:
+  * **Cloud**: Cung cấp các tài nguyên CNTT theo yêu cầu thông qua Internet, với mô hình thanh toán dựa trên mức sử dụng thực tế.
+  * **Global Infrastructure**: Các máy chủ được phân bổ theo hệ thống phân cấp địa lý
+    * `Vùng` (Region): Một khu vực địa lý (ví dụ: `ap-southeast-2 – Sydney`), và mỗi vùng có ít nhất ba AZs
+    * `Availability Zone (AZ)`: Có một hoặc nhiều máy chủ trong 1 AZ
+    * `Edge Location`: Cung cấp dịch vụ AWS có độ trễ chậm nhất có thể (ví dụ: `CDN CloudFront caching`)
 
-  * **Cloud**: On-demand distribution of IT resources via the Internet, with the model of pay-as-you-go.
-  * **Global Infrastructure**: Servers distributed into geographic hierarchy
-    * `Region`: A geographic area (e.g. `ap-southeast-2 – Sydney`), and each has at least three AZs
-    * `Availability Zone (AZ)`: Contains one or more within that AZ
-    * `Edge Location`: Provide AWS Services at lowest, possible latency (e.g `CDN CloudFront caching`)
+* Hiểu được những điểm khác biệt giữa các thuật ngữ IAM:
+  * `IAM User`: Người dùng/tài khoản cá nhân với thông tin xác thực vĩnh viễn
+  * `IAM Group`: Nhóm người dùng có quyền hạn tương tự nhau
+  * `IAM Policy`: Tài liệu xác định quyền truy cập và có thể được gán cho Nhóm (Group), Người dùng (User) hoặc Vai trò (Role) trong IAM.
+  * `IAM Role`:  Các phương thức linh hoạt để cấp quyền truy cập tạm thời
+
+* Hiểu được những điểm khác biệt giữa các loại ngân sách:
+  * `Cost`: Thông báo cho người dùng khi tổng chi phí đạt đến ngưỡng đã thiết lập trước
+  * `Usage`:  Thông báo cho người dùng khi tổng mức sử dụng **dịch vụ được chọn** đạt đến ngưỡng đã thiết lập trước.
+  * `RI` (Reservation Instance): Thông báo cho người dùng dựa trên mức độ sử dụng dịch vụ trả trước
+  * `Saving Plans`: Thông báo cho người dùng dựa trên mức độ sử dụng các dịch vụ cụ thể trong các gói tiết kiệm (saving plans)
+
+* Thành công tạo IAM User, Group, và Role
+* Có thể đăng nhập và chuyển đổi vai trò giữa các IAM user với quyền hạn khác nhau.
+* Tạo và áp dụng ngân sách hàng tháng để giám sát mức giá sử dụng dịch vụ
 
 ### Ảnh chụp tuần 1
 #### Những bài làm để nhận 100$
