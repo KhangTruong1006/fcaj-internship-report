@@ -18,9 +18,9 @@ pre: " <b> 1. </b> "
 
 **Tuần 6:** [Làm công việc E...](1.6-week6/)
 
-**Tuần 7:** [Làm công việc G...](1.7-week7/)
+**Tuần 7:** [Tải nguyên mẫu lên instance EC2; Tìm hiểu và thực hiện các bài thực hành về AWS S3 và CloudFront; tải các tài nguyên đồ họa của nguyên mẫu lên S3; tinh chỉnh cấu hình CloudFront; đồng thời kiểm thử trải nghiệm chơi cơ bản từ hai máy tính.](1.7-week7/)
 
-**Tuần 8:** [Làm công việc H...](1.8-week8/)
+**Tuần 8:** [Tìm hiểu và thực hành lab CloudWatch, DynamoDB, và EC2 Auto Scaling, và phác thảo các tài nguyên đồ họa game](1.8-week8/)
 
 **Tuần 9:** [Làm công việc I...](1.9-week9/)
 
@@ -28,4 +28,4 @@ pre: " <b> 1. </b> "
 
 **Tuần 11:** [Làm công việc M...](1.11-week11/)
 
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 12:** [Thử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.12-week12/)

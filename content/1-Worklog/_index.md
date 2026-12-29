@@ -19,9 +19,9 @@ pre: " <b> 1. </b> "
 
 **Week 6:** [Doing task E...](1.6-week6/)
 
-**Week 7:** [Doing task G...](1.7-week7/)
+**Week 7:** [Upload prototype to EC2 instance, Study and Execute labs of AWS S3 and CloudFront, Upload prototype's graphic resources to S3, Calibrate CloudFront, and Test basic gameplay from two machines](1.7-week7/)
 
-**Week 8:** [Doing task H...](1.8-week8/)
+**Week 8:** [Learn and execute labs of AWS CloudWatch, DynamoDB, and EC2 Auto Scaling, and conceptualize game graphic elements](1.8-week8/)
 
 **Week 9:** [Doing task I...](1.9-week9/)
 
@@ -29,4 +29,4 @@ pre: " <b> 1. </b> "
 
 **Week 11:** [Doing task M...](1.11-week11/)
 
-**Week 12:** [Doing task N...](1.12-week12/)
+**Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/)
