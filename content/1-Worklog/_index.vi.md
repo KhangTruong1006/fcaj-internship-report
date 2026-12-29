@@ -26,6 +26,6 @@ pre: " <b> 1. </b> "
 
 **Tuần 10:** [Làm công việc L...](1.10-week10/)
 
-**Tuần 11:** [Làm công việc M...](1.11-week11/)
+**Tuần 11:** [LThử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.11-week11/)
 
-**Tuần 12:** [Thử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.12-week12/)
+<!-- **Tuần 12:** [Thử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.12-week12/) -->
