@@ -1,59 +1,109 @@
 ---
 title: "Week 8 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
+{{% notice warning %}}
+⚠️ **Lưu ý:** Hoàn thành EC2 Auto
 {{% /notice %}}
-
 
 ### Week 8 Objectives:
 
 * Study and execute labs of AWS CloudWatch
-* Study and execute labs of AWS DynamoDB
+* Study AWS DynamoDB
 * Study and execute labs of AWS EC2 Auto Scaling
 * Conceptualize game graphic assets
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   |  Learn CloudWatch Fundatmentals <br> Execute labs of AWS CloudWatch | 12/08/2026 | 12/08/2026      | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)|
-| 3   | Learn DynamoDB Fundatmentals <br> Execute labs of AWS DynamoDB | 12/09/2026| 12/09/2026     | [Work with Amazon DynamoDB](https://000060.awsfcaj.com/)|
-| 4   | Learn and Execute labs of AWS EC2 Auto Scaling | 12/10/2026 | 12/10/2026      | [Amazon EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 1   |  Learn CloudWatch Fundatmentals <br> Execute labs of AWS CloudWatch | 12/07/2026 | 12/07/2026      | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/) <br> [CloudWatch Features](https://aws.amazon.com/cloudwatch/features/)|
+| 2   | Learn DynamoDB Fundatmentals: `Core Components`, `Primary Key`, `Secondary Index`, `Naming Rules and Data Types`, `Read Consistency`, and `Read/Write Capacity Mode`   | 12/08/2026| 12/08/2026     | [Work with Amazon DynamoDB](https://000060.awsfcaj.com/) <br> [DynamoDB Introduction](https://000060.awsfcaj.com/1-introduce/)|
+| 4   | Learn and Execute labs of AWS EC2 Auto Scaling  | 12/10/2026 1| 12/10/2026      | [Amazon EC2 Auto Scaling](https://000006.awsfcaj.com/)|
+| 5   | Discuss the art style for the project with team members <br> First conceptualize the game graphic assets | 12/11/2026| 12/11/2026     |  |
 
 
 ### Week 8 Achievements:
+* Understand the fundamentals of AWS CloudWatch:
+  * **Definition:** An AWS service that monitors, collects metrics/logs of other ultilizing AWS resources and application, graphs, and alarms users when something is out of place.
+  * **Several Main Features:** 
+    * `Metric`: Time series of numbers, e.g. `CPUUtilization` of an EC2 instance. It lives in a namespace and is identified by its dimension 
+    * `Logs`: Collects and stores log events in `Log Groups` and `Log Stream`. User can query to view them in `Logs Insight`
+    * `Alarms`: Monitor changes in one or multiple metrics before sending alarms via **Amazon SNS** when the threshold is met
+    * `Dashboard`: 	Custom pages of graphs and alarm widgets.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Understand the fundamentals of AWS DynamoDB:
+  * **Definition:** A fully managed, serverless, and distributed NoSQL database service, capable of fast and predictable performance with seamless scalability
+  * **Core Component:**
+    * `Table`: A collection of items where data are stored
+    * `Item`: Similar to the concept of records, rows, or tuples in other databases. Each table can have zero or more items.
+    * `Attribute`: Similar to columns in relational databases, each item can have one or more attributes.
+  * **Primary Key:** A unique identification for each item in a table. DynamoDB supports two types of primary keys.
+    * `Partition`: Simple unique primary keys
+    * `Composite`: Has two key attributes of `Partition` and `Sort` keys. It provide more flexibility in querying to users.
+  * **Secondary Index:** Instead of relying entirely on primary keys, a table can be queried through alternative attributes. 
+  * **Naming Rules and Data Types:** 
+    * `Naming Rules`: Names are case-senstive, must be encoded with `UTF-8`, and have the length from 3 to 255 characters.
+    * `Data Types`: DynamoDB supports multiple data types for table attributes (`Scalar`, `Document`, `Set`).
+  * **Read Consistency:**
+    * `Eventually Consistent Reads`: May return stale information if a writing operation just milliseconds ago
+    * `Strongly Consistent Reads`: Always return the latest data.
+  * **Read/Write Capacity Mode:**  
+    * `On-demand` Mode: DynamoDB flexibly adapt to real-time changes and offers users pay-on-demand price.
+    * `Provisioned` Mode: DynamoDB automatically scales based on specified configurations.
 
-* Successfully created and configured an AWS Free Tier account.
+* Understand the purpose of EC2 Auto Scaling:
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Understand how to use AWS CloudWatch for logging, monitoring, analyzing, and sending alarms when anomalies appear.
 
-* Used AWS CLI to perform basic operations such as:
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+### Week 8 Screenshots
+#### CloudWatch Lab
+##### Lab preparation
+![Lab Preparation](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Preparation.png)
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+![Stack created](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-CloudFront_Created.png)
+
+##### Metrics
+* View metrics <br>
+![View CPUUtilization Metrics](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-View_Metrics.png)
+
+* Search Expression <br>
+![Search Expression](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Search_Expressions.png)
+
+* Math Expression <br>
+![Math Expression](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Math_Expressions.png)
+
+* Dynamic Label <br>
+![Dynamic Label](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Dynamic_Lable.png)
+
+##### Logs
+* Log Groups and Log Streams <br>
+![Filter Logs](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Filter_Logs.png)
+
+![Filtered by SSM](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-SSM.png)
+
+![Set event expiration to a Week](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention.png)
+
+![Set event expiration successfully](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention_2.png)
+
+![Simulate Messages](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Simulate_Message.png.png)
+
+![Messages Simulation](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Visualize_Messages.png.png)
+
+##### Alarm
+![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm.png)
+
+![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm_Sent.png)
+
+#### EC2 Auto Scaling Labs
+
+
+### Goals for Week 9:
+* Learn how to draw 2D game map assets
+* Build 2D map tiles
+* Deploy new graphic assets and map to S3
+* Test the new map by playing matches in the website
