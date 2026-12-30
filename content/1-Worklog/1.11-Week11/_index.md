@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Week 12 Objectives:
+### Week 11 Objectives:
 
 * Conduct final tests on the workshop product
 * Finish and finalize group's workshop proposal, report, and architecture
@@ -22,7 +22,7 @@ pre: " <b> 1.11. </b> "
 
 
 
-### Week 12 Achievements:
+### Week 11 Achievements:
 * The product runs as expected
 * Recheck and finalize personal workshop and internship report
 * Finish and finalize group workshop's proposal, architect, and report.

@@ -29,4 +29,4 @@ pre: " <b> 1. </b> "
 
 **Week 11:** [Conduct final product tests and finalize Workshop report](1.11-week11/)
 
-<!-- **Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/) -->
+**Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/)
