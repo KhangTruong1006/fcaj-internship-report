@@ -23,10 +23,10 @@ pre: " <b> 1. </b> "
 
 **Week 8:** [Learn and execute labs of AWS CloudWatch, DynamoDB, and EC2 Auto Scaling, and conceptualize game graphic elements](1.8-week8/)
 
-**Week 9:** [Doing task I...](1.9-week9/)
+**Week 9:** [Design, build, and test game graphic assets](1.9-week9/)
 
 **Week 10:** [Doing task L...](1.10-week10/)
 
 **Week 11:** [Conduct final product tests and finalize Workshop report](1.11-week11/)
 
-**Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/)
+<!-- **Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/) -->

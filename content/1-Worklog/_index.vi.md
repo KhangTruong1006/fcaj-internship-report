@@ -22,10 +22,10 @@ pre: " <b> 1. </b> "
 
 **Tuần 8:** [Tìm hiểu và thực hành lab CloudWatch, DynamoDB, và EC2 Auto Scaling, và phác thảo các tài nguyên đồ họa game](1.8-week8/)
 
-**Tuần 9:** [Làm công việc I...](1.9-week9/)
+**Tuần 9:** [Thiết kết, phát triển, và thử nghiệm tài nguyên đồ họa của game](1.9-week9/)
 
 **Tuần 10:** [Làm công việc L...](1.10-week10/)
 
-**Tuần 11:** [LThử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.11-week11/)
+**Tuần 11:** [LThử nghiệm sản phẩm lần cuối cùng và hoàn thiện báo cáo Workshop](1.11-week11/)
 
-**Tuần 12:** [Thử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.12-week12/)
+<!-- **Tuần 12:** [Thử nghiệm sản phẩm cuối cùng và hoàn thiện báo cáo Workshop](1.12-week12/) -->
