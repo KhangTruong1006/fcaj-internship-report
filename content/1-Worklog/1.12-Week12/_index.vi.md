@@ -1,58 +1,32 @@
 ---
 title: "Worklog Tuần 12"
-date: 2024-01-01
+date: 2026-12-30
 weight: 2
 chapter: false
 pre: " <b> 1.12 </b> "
 ---
+
 {{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
+⚠️ **Lưu ý:** Week 12 is 2027, LMAO
 {{% /notice %}}
 
 ### Mục tiêu tuần 12:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Thực hiện các bài kiểm tra cuối cùng đối với sản phẩm của dự án workshop
+* Hoàn thiện và chốt lại đề xuất, báo cáo cũng như kiến ​​trúc hệ thống dự án của nhóm
+* Hoàn thành báo cáo thực tập cá nhân và workshop
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | | 28/12/2026  | 28/12/2026     |
-| 3   | | 29/12/2026  | 29/12/2026     | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | | 30/12/2026   | 30/12/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   |  | 31/12/2026   | 31/12/2026        | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | Thực hiện những bài test dự án cuối cùng                                        | 28/12/2026 | 28/12/2026 |   |
+| 3   | Kiểm tra và chỉnh sửa workshop cái nhân và báo cáo thực tập                     | 29/12/2026 | 29/12/2026 |   |
+| 4   | Hoàn thành đề xuất, báo cáo, và kiến trúc của workshop với các thành viên khác  | 30/12/2026 | 30/12/2026 |   |
+| 5   | Kiểm tra lại lần cuối báo cáo nhóm và cá nhân trước khi nộp cả hai              | 31/12/2026 | 31/12/2026 |   |
 
 
 
 ### Kết quả đạt được tuần 12:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Sản phẩm vận hành đúng như mong đợi
+* Kiểm tra lại và hoàn thiện báo cáo thực tập cũng như báo cáo workshop cá nhân
+* Hoàn tất và chốt lại đề xuất, kiến ​​trúc cùng báo cáo cho workshop nhóm

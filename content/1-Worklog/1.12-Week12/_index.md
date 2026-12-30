@@ -1,57 +1,32 @@
 ---
 title: "Week 12 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-12-30
+weight: 4
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+{{% notice warning %}}
+⚠️ **Lưu ý:** Week 12 is 2027, LMAO
+{{% /notice %}}
 
 ### Week 12 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Conduct final tests on the workshop product
+* Finish and finalize group's workshop proposal, report, and architecture
+* Finish individual internship report and workshop
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   |  | 12/28/2026 | 12/28/2026      |
-| 3   |  | 12/29/2026 | 12/29/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | | 12/30/2026 | 12/30/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | | 12/31/2026  | 12/31/2026       | <https://cloudjourney.awsstudygroup.com/> |
+| 1   | Conduct final product tests                                           | 12/28/2026 | 12/28/2026 |   |
+| 2   | Review and edit individual workshop and internship report             | 12/29/2026 | 12/29/2026 |   |
+| 3   | Finish workshop proposal, report, and architecture with team members  | 12/30/2026 | 12/30/2026 |   |
+| 4   | Final recheck on group and indiviual reports before submitting both   | 12/31/2026 | 12/31/2026 |   |
 
 
 
 ### Week 12 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* The product runs as expected
+* Recheck and finalize personal workshop and internship report
+* Finish and finalize group workshop's proposal, architect, and report.
