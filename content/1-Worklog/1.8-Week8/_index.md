@@ -5,9 +5,7 @@ weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Hoàn thành EC2 Auto
-{{% /notice %}}
+
 
 ### Week 8 Objectives:
 
@@ -54,53 +52,89 @@ pre: " <b> 1.8. </b> "
     * `On-demand` Mode: DynamoDB flexibly adapt to real-time changes and offers users pay-on-demand price.
     * `Provisioned` Mode: DynamoDB automatically scales based on specified configurations.
 
-* Understand the purpose of EC2 Auto Scaling:
-
+* Learned the benefits of EC2 `Auto Scaling Group (ASG)`:
+  * **High Availability:** Ensure the application alway available to users by automatically replacing failing instances.
+  * **Flexible Scalability:** Automatically scale in and out the number of instances according to actual demands, which optimizes budget.
+  * **Efficient Load Distribution**: By combining with Elastic Load Balancer, ASG help distribute the load evenly among instances, preventing overload on any particular server.
+  * **Cost Savings**: Only utilizes the right amount of resources to avoid wasting during low traffic. 
+  * **High Automation**: Reduce manual infrastructure management.
 
 * Understand how to use AWS CloudWatch for logging, monitoring, analyzing, and sending alarms when anomalies appear.
+* EC2 Instances successfully scaled up when using a program to simulate high traffic.
 
 
 ### Week 8 Screenshots
 #### CloudWatch Lab
 ##### Lab preparation
-![Lab Preparation](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Preparation.png)
 
-![Stack created](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-CloudFront_Created.png)
+![Stack created](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-CloudFront_Created.png)
 
 ##### Metrics
 * View metrics <br>
-![View CPUUtilization Metrics](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-View_Metrics.png)
+![View CPUUtilization Metrics](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-View_Metrics.png)
 
 * Search Expression <br>
-![Search Expression](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Search_Expressions.png)
+![Search Expression](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Search_Expressions.png)
 
 * Math Expression <br>
-![Math Expression](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Math_Expressions.png)
+![Math Expression](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Math_Expressions.png)
 
 * Dynamic Label <br>
-![Dynamic Label](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Dynamic_Lable.png)
+![Dynamic Label](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Dynamic_Lable.png)
 
 ##### Logs
 * Log Groups and Log Streams <br>
-![Filter Logs](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Filter_Logs.png)
+![Filter Logs](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Filter_Logs.png)
 
-![Filtered by SSM](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-SSM.png)
+![Filtered by SSM](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-SSM.png)
 
-![Set event expiration to a Week](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention.png)
+* Set event expiration to a week successfully <br>
+![Set event expiration to a week successfully](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Retention_2.png)
 
-![Set event expiration successfully](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention_2.png)
+![Simulate Messages](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Simulate_Message.png)
 
-![Simulate Messages](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Simulate_Message.png.png)
-
-![Messages Simulation](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Visualize_Messages.png.png)
+![Messages Visualization](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Visualize_Messages.png)
 
 ##### Alarm
-![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm.png)
+![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Alarm.png)
 
-![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm_Sent.png)
+![Set CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Alarm_Sent.png)
 
 #### EC2 Auto Scaling Labs
+##### VPC Setup
+![Create Lab VPC](/images/1-Worklog/1.8-Week8/EC2/EC2-VPC.png)
 
+##### Instances Setup
+![Launch EC2 Instance](/images/1-Worklog/1.8-Week8/EC2/EC2-Instance.png)
+
+![Launch RDS DB Instance](/images/1-Worklog/1.8-Week8/EC2/EC2-DB_Instance.png)
+
+##### Database and Lab Website Deployment
+![DB Set-up](/images/1-Worklog/1.8-Week8/EC2/EC2-DB_Setup.png)
+
+![Running Website](/images/1-Worklog/1.8-Week8/EC2/EC2-Web.png)
+
+##### CloudWatch
+
+![CloudWatch verification](/images/1-Worklog/1.8-Week8/EC2/EC2-CW_Setup.png)
+
+##### AMI
+![CloudWatch verification](/images/1-Worklog/1.8-Week8/EC2/EC2-AMI.png)
+
+##### Load Balancer
+![Target Group](/images/1-Worklog/1.8-Week8/EC2/EC2-TG.png)
+
+![Load Balancer](/images/1-Worklog/1.8-Week8/EC2/EC2-LB.png)
+
+##### Auto Scaling Group
+![ASG](/images/1-Worklog/1.8-Week8/EC2/EC2-ASG.png)
+
+##### Simulate
+![Simulate traffic](/images/1-Worklog/1.8-Week8/EC2/EC2-M_Test.png)
+
+![Traffic Spike](/images/1-Worklog/1.8-Week8/EC2/EC2-Spike.png)
+
+![Alarm Email](/images/1-Worklog/1.8-Week8/EC2/EC2-Spike.png)
 
 ### Goals for Week 9:
 * Learn how to draw 2D game map assets

@@ -5,9 +5,7 @@ weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Hoàn thành EC2 Auto
-{{% /notice %}}
+
 
 ### Mục tiêu tuần 8:
 
@@ -53,52 +51,89 @@ pre: " <b> 1.8. </b> "
     * Chế độ `Theo yêu cầu (On-demand)`: DynamoDB linh hoạt thích ứng với các thay đổi theo thời gian thực và áp dụng cơ chế thanh toán dựa trên mức sử dụng thực tế. 
     * Chế độ `Được cung cấp sẵn (Provisioned)`: DynamoDB tự động mở rộng quy mô dựa trên các cấu hình đã thiết lập.
 
-* Hiểu rõ mục đích của EC2 Auto Scaling:
+* Hiểu rõ mục đích của `Auto Scaling Group (ASG)` trên EC2:
+  * **Tính sẵn sàng cao (High Availability):** Đảm bảo ứng dụng luôn khả dụng với người dùng bằng cách tự động thay thế các instance bị lỗi. 
+  * **Khả năng mở rộng linh hoạt (Flexible Scalability):** Tự động tăng hoặc giảm số lượng instance dựa trên nhu cầu thực tế, giúp tối ưu hóa ngân sách. 
+  * **Phân bổ tải hiệu quả (Efficient Load Distribution):** Khi kết hợp với Elastic Load Balancer, ASG giúp phân bổ lưu lượng truy cập đồng đều giữa các instance, ngăn chặn tình trạng quá tải trên bất kỳ máy chủ nào. 
+  * **Tiết kiệm chi phí (Cost Savings):** Chỉ sử dụng lượng tài nguyên cần thiết, tránh lãng phí trong thời điểm lưu lượng truy cập thấp. 
+  * **Tính tự động hóa cao (High Automation):** Giảm bớt công việc quản lý hạ tầng thủ công.
 
-
-* Hiểu cách sử dụng AWS CloudWatch để ghi nhật ký (logging), giám sát, phân tích và gửi cảnh báo khi xuất hiện các điểm bất thường.
+* Hiểu cách sử dụng AWS CloudWatch để ghi nhật ký (logging), giám sát, phân tích và gửi cảnh báo khi phát hiện các dấu hiệu bất thường.
+* Các instance EC2 đã tự động mở rộng quy mô (scale up) thành công khi sử dụng chương trình mô phỏng lưu lượng truy cập cao.
 
 
 ### Ảnh chụp tuần 8
 #### Lab CloudWatch 
 ##### Chuẩn bị Lab
-![Chuẩn bị Lab](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Preparation.png)
 
-![Tạo Stack](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-CloudFront_Created.png)
+![Tạo Stack](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-CloudFront_Created.png)
 
 ##### Metrics
 * Xem metrics <br>
-![Xem CPUUtilization Metrics](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-View_Metrics.png)
+![Xem CPUUtilization Metrics](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-View_Metrics.png)
 
 * Biểu thức tìm kiếm <br>
-![Biểu thức tìm kiếm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Search_Expressions.png)
+![Biểu thức tìm kiếm](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Search_Expressions.png)
 
 * Biểu thức toán <br>
-![Biểu thức toán](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Math_Expressions.png)
+![Biểu thức toán](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Math_Expressions.png)
 
 * Dynamic Label <br>
-![Dynamic Label](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Dynamic_Lable.png)
+![Dynamic Label](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Dynamic_Lable.png)
 
 ##### Logs
 * Log Groups và Log Streams <br>
-![Lọc Logs](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Filter_Logs.png)
+![Lọc Logs](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Filter_Logs.png)
 
-![Lọc theo SSM](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-SSM.png)
+![Lọc theo SSM](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-SSM.png)
 
-![Đặt thời hạn hết hạn của sự kiện là một tuần](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention.png)
+* Đặt thời hạn hết hạn một tuần thành công <br>
+![Đặt thời hạn hết hạn một tuần thành công](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Retention_2.png)
 
-![Đặt thời hạn hết hạn thành công](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Retention_2.png)
+![Mô phỏng khói tin](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Simulate_Message.png)
 
-![Mô phỏng khói tin](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Simulate_Message.png.png)
-
-![Hình dung hóa lưu lượng](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Visualize_Messages.png.png)
+![Hình dung hóa lưu lượng](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Visualize_Messages.png)
 
 ##### Alarm
-![Cài đặt CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm.png)
+![Cài đặt CloudWatch/CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Alarm.png)
 
-![Nhận email CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch_Lab-Alarm_Sent.png)
+![Nhận email CloudWatch/CloudWatch Alarm](/images/1-Worklog/1.8-Week8/CloudWatch/CloudWatch_Lab-Alarm_Sent.png)
 
 #### Lab EC2 Auto Scaling 
+##### Tạo VPC
+![Tạo Lab VPC](/images/1-Worklog/1.8-Week8/EC2/EC2-VPC.png)
+
+##### Thiết lập instance
+![Thiết Lập EC2 Instance](/images/1-Worklog/1.8-Week8/EC2/EC2-Instance.png)
+
+![Thiết Lập RDS DB Instance](/images/1-Worklog/1.8-Week8/EC2/EC2-DB_Instance.png)
+
+##### Database and Lab Website Deployment
+![Tạo CSDL](/images/1-Worklog/1.8-Week8/EC2/EC2-DB_Setup.png)
+
+![Chạy Website](/images/1-Worklog/1.8-Week8/EC2/EC2-Web.png)
+
+##### CloudWatch
+
+![Thiết Lập CloudWatch](/images/1-Worklog/1.8-Week8/EC2/EC2-CW_Setup.png)
+
+##### AMI
+![Xác nhận CloudWatch](/images/1-Worklog/1.8-Week8/EC2/EC2-AMI.png)
+
+##### Cân bằng tải
+![Target Group](/images/1-Worklog/1.8-Week8/EC2/EC2-TG.png)
+
+![Cân bằng tải](/images/1-Worklog/1.8-Week8/EC2/EC2-LB.png)
+
+##### Auto Scaling Group
+![ASG](/images/1-Worklog/1.8-Week8/EC2/EC2-ASG.png)
+
+##### Mô phỏng
+![Mô phỏng lưu lượng](/images/1-Worklog/1.8-Week8/EC2/EC2-M_Test.png)
+
+![Lưu lượng thay đổi](/images/1-Worklog/1.8-Week8/EC2/EC2-Spike.png)
+
+![Email Cảnh Báo](/images/1-Worklog/1.8-Week8/EC2/EC2-Spike.png)
 
 ### Mục tiêu tuần 9
 * Tìm hiểu cách vẽ các tài nguyên bản đồ trò chơi 2D
