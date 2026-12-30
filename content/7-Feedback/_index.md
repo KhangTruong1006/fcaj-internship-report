@@ -6,42 +6,18 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
 
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+After two and a half months of studying at FCAJ, my overall opinion on the working environment is good. The workplace and amenities are nice. There are a lot of events sharing real-world IT industry knowledge, which I was not taught in university. However, what surprised me the most was the proactiveness of other members whenever I was at the office.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+The staff was always available and quick to respond when I don't know something, even out of working hours. Moreover, in events, they shared guidance, knowledge that is not in the program, and especially, the difficult experience that I had encountered while developing the workshop.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+During this period, I have learned a lot of new things, which expands my understanding on how real IT industry operates, especially the cloud infrasture. During my intership, I have opportunities to pratice labs on AWS serives, like VPC, EC2, or DynamoDB. Then I use that experience to implement and combine those services with my software product. <br>
+Additionally, this intership also assisted me on improving my soft skills when working with other members on my team, work-life prioritizing skills, and programming profiency.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
-
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
-
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
-
----
-
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
-
----
-
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+**4. Company Culture & Team Spirit**  
+What I remember the most when mentioning the culture and spirit of the company is the professionalism of each individual. They are serious about their study, but at the same time, the FCAJ members often share their knowledge and docuements to others, which is very helpful when researching. 
