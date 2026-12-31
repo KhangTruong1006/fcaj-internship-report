@@ -10,7 +10,7 @@ pre: " <b> 5.3. </b> "
 
 ![Architecture diagram](/images/2-Proposal/architecture.png)
 
-![The 12 steps on the diagram](/images/2-Proposal/architecture-steps.png)
+![The 12 steps on the diagram](/images/2-Proposal/architecture_table.png)
 
 ### Data flow
 

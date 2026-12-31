@@ -91,4 +91,4 @@ The mini hackathon also showed that AI-assisted development still requires plann
  
  ![2](/images/4-Events/4.2-Event_2/2.jpg)
 
- ![3](/images/4-Events/4.2-Event_2/2.jpg)
+ ![3](/images/4-Events/4.2-Event_2/3.jpg)

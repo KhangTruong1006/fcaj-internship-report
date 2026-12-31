@@ -10,7 +10,7 @@ pre: " <b> 5.3. </b> "
 
 ![Sơ đồ kiến trúc](/images/2-Proposal/architecture.png)
 
-![12 bước trên sơ đồ](/images/2-Proposal/architecture-steps.png)
+![12 bước trên sơ đồ](/images/2-Proposal/architecture_table.png)
 
 ### Luồng dữ liệu
 
