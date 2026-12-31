@@ -5,53 +5,36 @@ weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
 
 ### Week 10 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Refactor and make the game codebase readable
+* Implement authentication logic between the game and AWS Cognito 
+* Polish game background
+* Add and deploy character animation to server
+* Conduct full tests on the product
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | Refactor matchmaking codebase into readable and modular scripts | 12/21/2026 | 12/21/2026      |  |
+| 3   | Create and update new background graphic assets  | 12/22/2026 | 12/22/2026      |  |
+| 4   | Implement logic to authenticate user: <ul><li> Check user's token when access the website CloudFront URL</li><li> User redirection between game website and AWS Cognito</li> <li> Get user's token after login</li></ul>| 12/23/2026 | 12/23/2026      |  |
+| 5   | Merge animation scripts made by other member <br> Test the game in local machine   | 12/24/2026 | 12/24/2026      |  |
+| 6   | Push updated assets and server files to S3 <br> Rerun EC2 Instance <br> Conduct tests on updated workshop product | 12/25/2026 | 12/25/2026      |  |
 
 
 ### Week 10 Achievements:
+* The product codebase became readible and remained operational, following the *SRP* (Single Responsibility Principle)
+* The authentication process and user redirection between AWS cognito and game worked as intended
+* Animation synchronization and updated graphic assets run normally.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+### Week 10 Achievements:
 
-* Successfully created and configured an AWS Free Tier account.
+![Final Product](/images/1-Worklog/1.10-Week10/web_character.jpg)
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+### Goals for Week 11:
+* Conduct final tests with real players
+* Polish and finalize individual workshop
+* Polish and finalize group workshop, proposal, and AWS architecture

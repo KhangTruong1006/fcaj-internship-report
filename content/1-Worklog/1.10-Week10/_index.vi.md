@@ -5,55 +5,36 @@ weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 
 ### Mục tiêu tuần 10:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tái cấu trúc và cải thiện mã nguồn trò chơi để dễ đọc hơn
+* Triển khai logic xác thực giữa trò chơi và AWS Cognito
+* Hoàn thiện phần nền (background) của trò chơi
+* Thêm và triển khai hoạt ảnh nhân vật lên máy chủ
+* Thực hiện kiểm thử toàn diện cho sản phẩm
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | Tái cấu trúc cơ sở mã hệ thống ghép cặp thành các tập lệnh dễ đọc và có tính mô-đun | 21/12/2026  | 21/12/2026     |
+| 3   | Tạo và cập nhật các tài nguyên đồ họa nền mới  | 22/12/2026   | 22/12/2026      |  |
+| 4   |  Triển khai logic xác thực người dùng: <ul><li> Kiểm tra token của người dùng khi truy cập vào URL CloudFront của trang web</li><li> Chuyển hướng người dùng giữa trang web trò chơi và AWS Cognito</li><li> Lấy token của người dùng sau khi đăng nhập</li></ul> | 23/12/2026    | 23/12/2026       | |
+| 5   |  Gộp các tập lệnh hoạt ảnh do thành viên khác thực hiện <br> Kiểm thử trò chơi trên máy cục bộ | 24/12/2026    | 24/12/2026      | |
+| 6   | Đẩy các tài nguyên và tệp tin máy chủ đã cập nhật lên S3 <br> Chạy lại instance EC2 <br> Thực hiện kiểm thử trên sản phẩm workshop vừa được cập nhật  | 25/12/2026   | 25/12/2026      |  |
 
 
 ### Kết quả đạt được tuần 10:
+* Cơ sở mã sản phẩm trở nên dễ đọc và vẫn hoạt động như cũ, tuân theo *Nguyên tắc trách nhiệm duy nhất* (SRP - Single Responsibility Principle)
+* Quá trình xác thực và chuyển hướng người dùng giữa AWS cognito và trò chơi đã hoạt động như dự kiến
+* Đồng bộ hóa hoạt ảnh và nội dung đồ họa cập nhật chạy bình thường.
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+### Week 10 Achievements:
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+![Sản phẩm hoàn chỉnh](/images/1-Worklog/1.10-Week10/web_character.jpg)
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+### Mục tiêu tuần 11:
+* Thực hiện các thử nghiệm cuối cùng với người chơi thực tế
+* Hoàn thiện và tinh chỉnh workshop cá nhân
+* Hoàn thiện và tinh chỉnh workshop nhóm, đề xuất, và cấu trúc AWS tổng thể
