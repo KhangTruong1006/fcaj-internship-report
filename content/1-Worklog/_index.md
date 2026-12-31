@@ -13,20 +13,19 @@ pre: " <b> 1. </b> "
 
 **Week 3:** [Execute AWS EC2 labs, Learn and execute labs of AWS RDS, and plan the workshop project](1.3-week3/)
 
-**Week 4:** [Doing task C...](1.4-week4/)
+**Week 4:** [Research Unity Engine, Develop Game Movement, Attack, and Health System](1.4-week4/)
 
-**Week 5:** [Doing task D...](1.5-week5/)
+**Week 5:** [Develop Stamina and Match Systems, Improve Defense and Attack Systems](1.5-week5/)
 
-**Week 6:** [Doing task E...](1.6-week6/)
+**Week 6:** [Research WebGL and Dedicated Linux Server, Transform Codebase To Handle Multiplayer](1.6-week6/)
 
-**Week 7:** [Upload prototype to EC2 instance, Study and Execute labs of AWS S3 and CloudFront, Upload prototype's graphic resources to S3, Calibrate CloudFront, and Test basic gameplay from two machines](1.7-week7/)
+**Week 7:** [Study and Execute labs of AWS S3 and CloudFront, Upload prototype to EC2 and S3, Calibrate CloudFront, and Test basic gameplay from two machines](1.7-week7/)
 
 **Week 8:** [Learn and execute labs of AWS CloudWatch, DynamoDB, and EC2 Auto Scaling, and conceptualize game graphic elements](1.8-week8/)
 
 **Week 9:** [Design, build, and test game graphic assets](1.9-week9/)
 
-**Week 10:** [Doing task L...](1.10-week10/)
+**Week 10:** [Refactor Codebase, Implement Authentication Logic, Polish Graphic, and Test Game](1.10-week10/)
 
 **Week 11:** [Conduct final product tests and finalize Workshop report](1.11-week11/)
 
-<!-- **Week 12:** [Conduct final product tests and finalize Workshop report](1.12-week12/) -->
