@@ -16,3 +16,4 @@ Trong quá trình phát triển dự án cho buổi hội thảo, vấn đề k�
 Bài blog này chia sẻ quá trình triển khai một tựa game Unity WebGL lên AWS bằng Amazon S3 và CloudFront. Nội dung bao gồm tổng quan kiến trúc, các bước triển khai và những cấu hình quan trọng như Origin Access Control (OAC), Default Root Object và Cache Invalidation. Thông qua dự án này, tôi có thêm kinh nghiệm thực tế về lưu trữ và phân phối nội dung trên AWS, đồng thời xây dựng nền tảng cho việc phát triển game Multiplayer trong tương lai.
 
 ###  [Blog 3 - CLOUDFRONT LÀM CỔNG VÀO CHO GAME SERVER: CHẶN NGƯỜI NGHE LÉN WI-FI, NHƯNG CHƯA CHẶN ĐƯỢC DOS](3.3-Blog3/)
+Bài viết giải thích cách người chơi kết nối tới nhiều game server qua Amazon CloudFront: cách này bảo vệ được gì, chưa bảo vệ được gì, và làm sao chặn kết nối thẳng vào server.
