@@ -6,9 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-{{% notice warning %}} 
-⚠️ **Note:** Nhớ kiểm tra
-{{% /notice %}}
 
 ### Week 3 Objectives:
 
@@ -75,7 +72,7 @@ pre: " <b> 1.3. </b> "
 ![Connect to Linux EC2 Instance via MobaXterm](/images/1-Worklog/1.3-Week3/EC2_Lab-Linux_MobaXterm.png)
 
 * Create Windows EBS instance snapshot <br>
-![Windows instance snapshot](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_Snapshots.png.png)
+![Windows instance snapshot](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_Snapshots.png)
 
 * Create Windows Amazon Machine Image (AMI) <br>
 ![Windows AMI](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_AMI.png)
@@ -83,13 +80,15 @@ pre: " <b> 1.3. </b> "
 * Connect to Windows AMI Instance via RDP <br>
 ![Connect to Windows AMI Instance via RDP](/images/1-Worklog/1.3-Week3/EC2-Lab-Windows_Server_AMI.png)
 
-{{% notice warning %}} 
-⚠️ **Note:** Add RDS screenshots and detail Goals for next four sweeks
-{{% /notice %}}
 #### RDS Labs
 
-
+![RDS Instance](/images/1-Worklog/1.3-Week3/RDS_Lab-Instance.png)
 
 
 ### Goals for Week 4:
-* Develop workshop
+* Learn how to develop character's movement and actions in Unity Engine
+* Develop Character/Fighter Mechanics:
+    * `Movement`: Moving left and right
+    * `Defense`: Ducking and Blocking
+    * `Attack`: Light, Medium, and Heavy punch
+* Test character inputs and first mechanices

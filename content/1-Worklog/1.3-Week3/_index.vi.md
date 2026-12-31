@@ -6,9 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-{{% notice warning %}} 
-⚠️ **Note:** Nhớ kiểm tra
-{{% /notice %}}
 
 ### Mục tiêu tuần 3:
 
@@ -19,11 +16,11 @@ pre: " <b> 1.3. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   |Làm bài lab của EC2: <ul><li> Khởi tạo `Window` EC2 instance</li> <li> Khởi tạo `Linux` EC2 instance</li> <li> Tìm hiểu các chức năng điều khiển cơ bản của EC2</li> <li>Khỏi tạo User Management Application trên Linux instance </li> <li>Cài đặt Node.js trên Windows instance </li> </ul> | 03/11/2026   | 03/11/2026  | [Khởi tạo Microsoft Windows Server 2025 Instance](https://000004.awsfcaj.com/3-launchwindowsinstance/) <br> [Khởi tạo Amazon Linux Instance](https://000004.awsfcaj.com/4-launchlinuxinstance/) <br>  [Amazon EC2 Cơ bản](https://000004.awsfcaj.com/5-amazonec2basic/) <br> [Khởi tạo an AWS User Management Application trên Amazon Linux 2023](https://000004.awsfcaj.com/6-awsfcjmanagement-linux/) <br> [Cài đặt Node.js Applications trên Amazon EC2 Windows](https://000004.awsfcaj.com/7-awsfcjmanagement-windows/) <br>|
-| 3   | Tiềm hiểu về AWS RDS | 04/11/2026   | 04/11/2026      |[Amazon Relational Database Service (Amazon RDS)](https://000005.awsfcaj.com/) |
-| 4   | - Làm RDS lab: <ul><li> Tạo `VPC`, `Security Group`, and `Subnet group` cho database</li> <li>Tạo database và EC2 instances</li> <li>Kết nối vào `RDS` thông qua `EC2` instance và khỏi tạo ứng dụng </li></ul> | 05/11/2026   | 05/11/2026      | [RDS Prequistic](https://000005.awsfcaj.com/2-prerequiste/) [Create RDS database instance](https://000005.awsfcaj.com/3-create-rds/) [Launch EC2 Instance](https://000005.awsfcaj.com/4-create-ec2/) [Application Deployment](https://000005.awsfcaj.com/5-deploy-app/)|
-| 5   | Họp và bàn luận về ý tưởng workshop với các thành viên nhóm còn lại| 06/11/2026   | 06/11/2026     |  |
-| 6   | Lập kế hoạch cho dự án workshop: <ul><li>Những dịch vụ AWS sẽ dùng trong workshop</li><li> Những tính năng chính sẽ có trong dự án </li> <li>Workshop MVP</li><li>Thời gian và mốc tiến độ cho từng quá trình phát triển</li></ul>   | 07/11/2026   | 07/11/2026      | |
+| 3   |Làm bài lab của EC2: <ul><li> Khởi tạo `Window` EC2 instance</li> <li> Khởi tạo `Linux` EC2 instance</li> <li> Tìm hiểu các chức năng điều khiển cơ bản của EC2</li> <li>Khỏi tạo User Management Application trên Linux instance </li> <li>Cài đặt Node.js trên Windows instance </li> </ul> | 03/11/2026   | 03/11/2026  | [Khởi tạo Microsoft Windows Server 2025 Instance](https://000004.awsfcaj.com/3-launchwindowsinstance/) <br> [Khởi tạo Amazon Linux Instance](https://000004.awsfcaj.com/4-launchlinuxinstance/) <br>  [Amazon EC2 Cơ bản](https://000004.awsfcaj.com/5-amazonec2basic/) <br> [Khởi tạo an AWS User Management Application trên Amazon Linux 2023](https://000004.awsfcaj.com/6-awsfcjmanagement-linux/) <br> [Cài đặt Node.js Applications trên Amazon EC2 Windows](https://000004.awsfcaj.com/7-awsfcjmanagement-windows/) <br>|
+| 4   | Tiềm hiểu về AWS RDS | 04/11/2026   | 04/11/2026      |[Amazon Relational Database Service (Amazon RDS)](https://000005.awsfcaj.com/) |
+| 5   | - Làm RDS lab: <ul><li> Tạo `VPC`, `Security Group`, and `Subnet group` cho database</li> <li>Tạo database và EC2 instances</li> <li>Kết nối vào `RDS` thông qua `EC2` instance và khỏi tạo ứng dụng </li></ul> | 05/11/2026   | 05/11/2026      | [RDS Prequistic](https://000005.awsfcaj.com/2-prerequiste/) [Create RDS database instance](https://000005.awsfcaj.com/3-create-rds/) [Launch EC2 Instance](https://000005.awsfcaj.com/4-create-ec2/) [Application Deployment](https://000005.awsfcaj.com/5-deploy-app/)|
+| 6   | Họp và bàn luận về ý tưởng workshop với các thành viên nhóm còn lại| 06/11/2026   | 06/11/2026     |  |
+| 7   | Lập kế hoạch cho dự án workshop: <ul><li>Những dịch vụ AWS sẽ dùng trong workshop</li><li> Những tính năng chính sẽ có trong dự án </li> <li>Workshop MVP</li><li>Thời gian và mốc tiến độ cho từng quá trình phát triển</li></ul>   | 07/11/2026   | 07/11/2026      | |
 
 
 ### Kết quả đạt được tuần 3:
@@ -74,7 +71,7 @@ pre: " <b> 1.3. </b> "
 ![Kết nối vào Linux EC2 Instance thông qua MobaXterm ](/images/1-Worklog/1.3-Week3/EC2_Lab-Linux_MobaXterm.png)
 
 * Tạo Windows EBS instance snapshot <br>
-![Windows instance snapshot](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_Snapshots.png.png)
+![Windows instance snapshot](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_Snapshots.png)
 
 * Tạo Windows Amazon Machine Image (AMI) <br>
 ![Windows AMI](/images/1-Worklog/1.3-Week3/EC2_Lab-Windows_AMI.png)
@@ -82,11 +79,9 @@ pre: " <b> 1.3. </b> "
 * Kết nối vào Windows AMI Instance thông qua RDP <br>
 ![Kết nối vào Windows AMI Instance thông qua RDP](/images/1-Worklog/1.3-Week3/EC2-Lab-Windows_Server_AMI.png)
 
-{{% notice warning %}} 
-⚠️ **Note:** Add RDS screenshots and detail Goals for next four sweeks
-{{% /notice %}}
-#### RDS Labs
+#### RDS Lab
 
+![RDS Instance](/images/1-Worklog/1.3-Week3/RDS_Lab-Instance.png)
 
 ### Mục tiêu tuần 4:
 * Develop workshop
