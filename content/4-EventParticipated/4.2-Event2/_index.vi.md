@@ -6,120 +6,88 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 # Bài thu hoạch “AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Giới thiệu về Kiro cùng các năng lực phát triển của nền tảng này, bao gồm cách thức hỗ trợ các nhà phát triển trong suốt quy trình xây dựng phần mềm.
+- Giải thích khái niệm về vòng đời phát triển dựa trên trí tuệ nhân tạo (AI) và cách AI có thể hỗ trợ trong các giai đoạn lập kế hoạch, triển khai và lặp lại (cải tiến).
+- Minh họa cách Kiro tương tác với các thư mục dự án, công cụ và các phương thức tích hợp, chẳng hạn như Giao thức Ngữ cảnh Mô hình (Model Context Protocol - MCP).
 
 ### Danh Sách Diễn Giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Tinh** – AWS Community Builder
 
 ### Nội Dung Nổi Bật
+#### Giới thiệu về Kiro và quy trình phát triển với sự hỗ trợ của AI
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Phiên thảo luận đầu tiên tập trung giới thiệu Kiro – một môi trường phát triển tích hợp AI, hỗ trợ nhiều mô hình khác nhau, bao gồm các mô hình từ Anthropic, OpenAI và Amazon. Điều này mang lại sự linh hoạt cho các nhà phát triển khi lựa chọn mô hình phù hợp cho từng tác vụ cụ thể.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+Diễn giả cũng giới thiệu khái niệm "vòng đời phát triển dựa trên AI" (AI-driven development lifecycle - AI-DLC). Quy trình phát triển phần mềm truyền thống thường bao gồm các giai đoạn: lập kế hoạch, phân tích yêu cầu, thiết kế, triển khai, kiểm thử, bàn giao và bảo trì. Phát triển với sự hỗ trợ của AI có thể tham gia vào nhiều giai đoạn trong số này, giúp nhà phát triển làm rõ yêu cầu, đề xuất kế hoạch thực hiện, tạo mã nguồn và đánh giá kết quả.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+Quy trình làm việc được trình bày theo mô hình lặp lại (iterative):
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+1. Nhà phát triển đưa ra một tác vụ hoặc yêu cầu.
+2. AI đề xuất một kế hoạch hoặc tập hợp các tác vụ cần thực hiện.
+3. Nhà phát triển xem xét và phê duyệt đề xuất, hoặc đưa ra các điều chỉnh.
+4. AI tiếp tục thực hiện công việc dựa trên kế hoạch đã được phê duyệt.
+5. Nhà phát triển đánh giá kết quả và cung cấp phản hồi cho đến khi đạt được kết quả mong đợi.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Các mô hình, công cụ và tích hợp thông qua MCP
 
-#### Domain-Driven Design (DDD)
+Bài thuyết trình phân biệt rõ giữa mô hình AI và môi trường bao quanh nó. Bản thân mô hình cung cấp khả năng suy luận, nhưng để thực hiện các tác vụ thực tế, nó cần có các công cụ phù hợp và ngữ cảnh đầy đủ. Diễn giả ví von điều này giống như một bộ não cần các nguồn lực khác để hoàn thành công việc.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+Kiro hỗ trợ thiết lập các tích hợp thông qua giao tiếp hội thoại. Chẳng hạn, người dùng có thể hỏi cách kết nối một dịch vụ như Figma thông qua giao thức MCP; khi đó, Kiro sẽ giải thích các phương thức khả thi và hướng dẫn người dùng thực hiện thiết lập.
 
-#### Event-Driven Architecture
+Diễn giả cũng giới thiệu khu vực cài đặt, nơi người dùng có thể quản lý các công cụ và tích hợp. Thông điệp chính ở đây là: mức độ hữu ích của một trợ lý AI không chỉ phụ thuộc vào mô hình được chọn, mà còn phụ thuộc vào các công cụ, chỉ dẫn và ngữ cảnh dự án mà trợ lý đó có quyền truy cập.
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+#### Thay đổi mô hình và công cụ phát triển
 
-#### Compute Evolution
+Bài thuyết trình nhấn mạnh tính linh hoạt trong việc thay đổi mô hình hoặc công cụ lập trình trong suốt quá trình thực hiện dự án. Nếu một mô hình hoặc dịch vụ đạt đến giới hạn sử dụng, các nhà phát triển có thể chuyển sang một tùy chọn khác được hỗ trợ mà vẫn tiếp tục công việc của mình.
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+Tính năng này đặc biệt hữu ích trong các trường hợp ngân sách hoặc hạn mức sử dụng (credit) bị giới hạn. Các nhà phát triển có thể dành riêng những mô hình mạnh mẽ hơn hoặc đắt tiền hơn cho các tác vụ đòi hỏi khả năng suy luận sâu, đồng thời sử dụng các mô hình khác hoặc công cụ cục bộ cho những công việc đơn giản hơn. Việc lựa chọn nên dựa trên độ phức tạp của tác vụ, chất lượng đầu ra mong muốn và các nguồn lực hiện có.
 
-#### Amazon Q Developer
+#### Kiro Agent và các phiên làm việc song song
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+Một phần quan trọng của buổi thảo luận tập trung vào Kiro Agent – ​​một trợ lý kỹ thuật số cá nhân có khả năng điều phối công việc trên nhiều phiên làm việc khác nhau.
+
+Thay vì xử lý mọi tác vụ trong một cuộc hội thoại kéo dài, Kiro Agent có thể tạo các phiên làm việc riêng biệt cho từng hoạt động cụ thể. Chẳng hạn, nó có thể phân bổ các công việc như nghiên cứu, triển khai hoặc soạn thảo tài liệu vào những phiên riêng biệt, sau đó tổng hợp tiến độ thông qua tác nhân chính (main agent).
+
+Cách tiếp cận này giúp duy trì tính độc lập giữa các tác vụ và giảm bớt lượng ngữ cảnh không cần thiết trong cuộc hội thoại chính. Một tác vụ nghiên cứu không nhất thiết phải bao gồm toàn bộ lịch sử của một cuộc thảo luận về triển khai; do đó, việc tách biệt công việc giúp quy trình trở nên tập trung hơn, đồng thời hạn chế việc lặp lại ngữ cảnh không cần thiết.
+
+Diễn giả ví tác nhân này như một người quản lý dự án: người dùng đưa ra chỉ dẫn cho tác nhân chính, và tác nhân này sẽ điều phối các tác vụ nhỏ hơn rồi báo cáo kết quả. Người dùng có thể tiếp tục giao việc mà không cần phải tự tay quản lý từng phiên làm việc riêng lẻ.
+
+Bài thuyết trình cũng giới thiệu các tính năng ghi nhớ và học hỏi của Kiro Agent. Người dùng có thể lưu lại những bài học kinh nghiệm và xem lại những gì tác nhân đã học được từ các công việc trước đó. Những bài học này giúp tác nhân tuân thủ các phương pháp ưu tiên trong những tác vụ sau này. Tuy nhiên, các bài học đã lưu vẫn cần được kiểm tra lại, vì thông tin không chính xác hoặc lỗi thời có thể ảnh hưởng tiêu cực đến kết quả trong tương lai.
+
+#### Không gian làm việc (Workspace) và các chế độ cấp quyền
+
+Diễn giả đã minh họa cách không gian làm việc được chọn sẽ quyết định ngữ cảnh dự án mà AI có thể truy cập. Người dùng cần đảm bảo rằng Kiro đang hoạt động trong thư mục mong muốn để nó có thể truy cập đúng các tệp tin và hiểu rõ cấu trúc dự án.
+
+Buổi thảo luận cũng đề cập đến các chế độ tương tác hoặc cấp quyền khác nhau, bao gồm chế độ thông thường (normal), chế độ chỉ đọc (read-only) và chế độ YOLO. Các chế độ này quy định mức độ tự do của AI trong việc thực hiện thay đổi hoặc thi hành các thao tác. Các nhà phát triển nên chọn chế độ phù hợp với từng tác vụ và cần thận trọng khi cấp quyền cho tác nhân thực hiện sửa đổi tệp tin hoặc chạy các lệnh.
+
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
+1. **Sử dụng AI trong suốt vòng đời phát triển.** AI có thể hỗ trợ các giai đoạn lập kế hoạch, triển khai và đánh giá, chứ không chỉ dừng lại ở việc tạo mã nguồn.
+2. **Duy trì sự tham gia của con người trong các quyết định.** Việc xem xét các kế hoạch và phê duyệt những thay đổi quan trọng giúp đảm bảo kết quả cuối cùng đáp ứng đúng các yêu cầu thực tế.
+3. **Cung cấp bối cảnh và công cụ phù hợp cho AI.** Một không gian làm việc thích hợp, các hướng dẫn rõ ràng cùng việc tích hợp các giao thức như MCP (Model Context Protocol) sẽ giúp trợ lý AI hoạt động hiệu quả hơn.
+4. **Tách biệt các tác vụ độc lập khi cần thiết.** Việc chia nhỏ thành nhiều phiên làm việc tập trung giúp giảm bớt các thông tin ngữ cảnh không cần thiết, đồng thời cho phép các công việc như nghiên cứu, lập trình và viết tài liệu được thực hiện song song.
+5. **Kiểm tra bộ nhớ và các bài học kinh nghiệm của tác nhân AI.** Những kiến ​​thức dự án có thể tái sử dụng sẽ giúp tăng tính nhất quán, nhưng cần được kiểm chứng lại độ chính xác.
+6. **Quản lý các hạn mức sử dụng (credits) AI một cách có tính toán.** Việc giới hạn tài nguyên sẽ thúc đẩy các nhà phát triển lựa chọn mô hình phù hợp và phân bổ năng lực xử lý tương ứng với độ phức tạp của từng tác vụ.
+7. **Tạo ra các sản phẩm dự án hoàn chỉnh.** Mã nguồn, cấu hình triển khai và tài liệu hướng dẫn đầy đủ sẽ giúp dự án dễ dàng được tái tạo, đánh giá và bảo trì hơn.
+8. **Phát triển giải pháp hướng tới vấn đề thực tế của người dùng.** Một ứng dụng hữu ích cần giải quyết một nhu cầu cụ thể, thay vì chỉ được tạo ra để trình diễn khả năng của một công cụ.
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
 
 ### Trải nghiệm trong event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Sự kiện này rất hữu ích vì nó chuyển từ phần giới thiệu về Kiro sang một hoạt động xây dựng sản phẩm thực tế. Các phần minh họa đã giúp làm rõ cách một tác nhân AI (AI agent) có thể điều phối các tác vụ, xử lý ngữ cảnh dự án và sử dụng các phiên làm việc riêng biệt thay vì chỉ dựa vào một chuỗi hội thoại kéo dài duy nhất.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+Hoạt động "mini hackathon" cũng cho thấy rằng quy trình phát triển với sự hỗ trợ của AI vẫn đòi hỏi công tác lập kế hoạch và quản lý tài nguyên. Ngay cả khi một công cụ có thể tạo mã nguồn nhanh chóng, các nhà phát triển vẫn cần xác định mục tiêu xây dựng, đưa ra yêu cầu rõ ràng, kiểm tra kết quả đầu ra và quản lý các hạn mức tài nguyên (credits) hiện có. Việc chú trọng vào các kho lưu trữ trên GitHub và các bài đăng công khai về dự án cũng khuyến khích người tham gia chuyển đổi các thử nghiệm của mình thành những sản phẩm cụ thể mà người khác có thể xem xét và học hỏi.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+ ![1](/images/4-Events/4.2-Event_2/1.jpg)
+ 
+ ![2](/images/4-Events/4.2-Event_2/2.jpg)
+
+ ![3](/images/4-Events/4.2-Event_2/2.jpg)

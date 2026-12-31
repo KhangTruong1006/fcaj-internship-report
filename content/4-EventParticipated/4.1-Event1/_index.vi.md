@@ -10,115 +10,99 @@ pre: " <b> 4.1. </b> "
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Lộ trình AWS dành cho người mới bắt đầu.
+- Chia sẻ các phương pháp tích hợp công cụ AI vào quy trình phát triển phần mềm.
+- Trình bày những bài học thực tiễn từ một dự án thực tập sử dụng các dịch vụ AWS để xây dựng và vận hành một trò chơi trực tuyến nhiều người chơi.
+- Giúp người tham gia hiểu rõ các lợi ích, hạn chế và sự đánh đổi khi lựa chọn dịch vụ đám mây cũng như thiết kế kiến ​​trúc ứng dụng.
 
 ### Danh Sách Diễn Giả
 
 - **Thinh Nguyen** – STYUL Solutions
-- **Henry Duc Bui** – CloudThinker
+- **Henry Duc Bui** – CloudThinker - Head of Engineering
 - **Hung Tran** – NAB
 - **Dao Luong** – FCAJ
 - **Khang Duong** – FCAJ
-- **Tuan Tran** – FCAJ
+- **Tuan Tran** – FCAJ - FPTU Backend Developer
 
 ### Nội Dung Nổi Bật
+#### Các tài nguyên học tập AWS dành cho người mới bắt đầu
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Giới thiệu một số tài nguyên giúp người mới bắt đầu học AWS và tích lũy kinh nghiệm thực tế:
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **AWS Skill Builder:** Cung cấp nội dung học tập có cấu trúc, các khóa học và lộ trình học tập cho nhiều chủ đề AWS khác nhau.
+- **AWS Study Group:** Tạo cơ hội để người học cùng nghiên cứu, thảo luận về các chủ đề kỹ thuật và hỗ trợ lẫn nhau.
+- **AWS Builder Center:** Cung cấp không gian cộng đồng, nơi các nhà phát triển có thể học hỏi, chia sẻ sản phẩm của mình và kết nối với những người khác.
+- **Cloud Quest:** Mang đến trải nghiệm học tập thông qua trò chơi, giúp người dùng thực hành các khái niệm AWS bằng các thử thách tương tác.
+- Các bài thực hành (hands-on labs) và lộ trình học tập cho phép người học áp dụng kiến ​​thức lý thuyết thay vì chỉ đọc tài liệu hoặc xem bài giảng.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+#### Học hỏi từ việc xây dựng một "nhà máy phần mềm" (software factory)
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- **Lên ý tưởng và lập kế hoạch:** Sử dụng AI để khám phá ý tưởng, làm rõ các yêu cầu và chia nhỏ công việc thành những nhiệm vụ cụ thể.
+- **Lập trình (Coding):** Sử dụng các trợ lý AI để hỗ trợ triển khai tính năng và tìm hiểu các đoạn mã nguồn chưa quen thuộc.
+- **Đánh giá mã nguồn (Code review):** Sử dụng AI để phát hiện các vấn đề tiềm ẩn và đề xuất cải tiến trước khi hợp nhất mã (merge pull request).
+- **Kiểm thử (Testing):** Sử dụng AI để hỗ trợ tạo các bài kiểm thử toàn trình (end-to-end tests) và xem xét kết quả kiểm thử.
 
-#### Domain-Driven Design (DDD)
+Một số bài học thực tiễn:
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- Cung cấp cho AI bối cảnh rõ ràng và các nhiệm vụ được xác định cụ thể. Những yêu cầu (prompt) quá mơ hồ có thể dẫn đến kết quả khó kiểm chứng hoặc khó tích hợp.
+- Lưu trữ các hướng dẫn dự án và bối cảnh chung tại một vị trí tập trung (ví dụ: một thư mục điều phối hoặc tệp `agent.md`) để các công cụ AI có thể tuân thủ các quy ước thống nhất.
+- Con người (nhà phát triển) phải chịu trách nhiệm xem xét các thay đổi do AI tạo ra. Kết quả từ AI chỉ nên được coi là sự hỗ trợ, không nên mặc nhiên tin tưởng hoàn toàn là mã nguồn đúng đắn.
+- Thực hiện các yêu cầu hợp nhất mã (pull request) với quy mô nhỏ để giúp việc đánh giá, kiểm thử và sửa lỗi trở nên dễ dàng hơn.
+- Hỗ trợ kiểm thử tự động bằng các bằng chứng cụ thể như ảnh chụp màn hình hoặc video, đặc biệt là đối với các bài kiểm thử toàn trình (end-to-end tests).
 
-#### Event-Driven Architecture
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+#### Ba tháng thực tập tại First Cloud Journey
 
-#### Compute Evolution
+**Thiết kế trò chơi và ghép cặp người chơi (matchmaking)**
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- Người chơi được ghép cặp dựa trên hệ thống xếp hạng ELO, với chênh lệch xếp hạng tối đa là 20 điểm.
+- Mỗi lượt chơi có giới hạn thời gian là 30 giây.
+- Mỗi người chơi chỉ được thực hiện một nước đi trong mỗi lượt. **Kiến trúc và các dịch vụ AWS**
 
-#### Amazon Q Developer
+Dự án đã sử dụng một số dịch vụ AWS để hỗ trợ hệ thống backend của trò chơi và ứng dụng web:
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **AWS Lambda** đảm nhận logic ứng dụng phía backend.
+- **Amazon API Gateway** cung cấp các API HTTP và kênh giao tiếp WebSocket giữa client và backend.
+- **Amazon DynamoDB** lưu trữ dữ liệu ứng dụng và trò chơi.
+- **Amazon Cognito** hỗ trợ xác thực người dùng và quản lý danh tính.
+- **Amazon SQS** cung cấp cơ chế hàng đợi tin nhắn (message queuing) cho các tác vụ xử lý bất đồng bộ.
+- **Amazon EventBridge** hỗ trợ các tác vụ dựa trên sự kiện (event-driven) và các tác vụ được lên lịch.
+- **AWS Amplify** hỗ trợ ứng dụng web cùng quy trình triển khai ứng dụng đó.
+
+**Lựa chọn DynamoDB và ElastiCache trong quá trình phát triển**
+
+Diễn giả giải thích rằng DynamoDB hoàn toàn đáp ứng được các yêu cầu của lối chơi theo lượt (turn-based) trong dự án. Do người chơi thực hiện hành động theo từng lượt riêng biệt, trò chơi không đòi hỏi mô hình truy cập có độ trễ cực thấp và liên tục như một số ứng dụng thời gian thực (real-time). Mặc dù ElastiCache có thể hữu ích hơn đối với các khối lượng công việc cần truy cập thường xuyên vào dữ liệu tạm thời hoặc dữ liệu được yêu cầu liên tục, nhưng việc thêm bộ nhớ đệm (cache) cũng làm tăng độ phức tạp và chi phí. Do đó, quyết định sử dụng dịch vụ nào nên dựa trên mô hình truy cập của ứng dụng thay vì chỉ đơn thuần là bổ sung thêm các dịch vụ khác.
+
+**Những sai lầm và bài học kinh nghiệm**
+
+Dự án cũng bộc lộ một số vấn đề trong quá trình triển khai, từ đó rút ra những bài học hữu ích:
+
+- Việc liên tục thăm dò (polling) SQS đã tạo ra số lượng yêu cầu rất lớn, lên tới khoảng 863.000 yêu cầu. Trải nghiệm này cho thấy tầm quan trọng của việc lựa chọn thiết kế dựa trên sự kiện (event-driven) thay vì thực hiện thăm dò quá thường xuyên.
+- EventBridge có thể được sử dụng để thực hiện các kiểm tra theo lịch trình và xử lý các trận đấu không còn hoạt động, từ đó giảm bớt nhu cầu thăm dò liên tục.
+- Các hàm Lambda nên sử dụng các vai trò IAM (IAM roles) riêng biệt, chỉ cấp những quyền cần thiết cho từng hàm. Cách làm này tuân thủ nguyên tắc "quyền hạn tối thiểu" (principle of least privilege) và hạn chế các truy cập không cần thiết.
+- Các giá trị nhạy cảm và cấu hình ứng dụng nên được quản lý thông qua các dịch vụ chuyên biệt như Systems Manager Parameter Store, AWS Secrets Manager và AWS Key Management Service (KMS), thay vì nhúng trực tiếp vào mã nguồn.
+- Các phiên bản (versions) và bí danh (aliases) của Lambda giúp quản lý quá trình triển khai và kiểm soát phiên bản nào đang được sử dụng trong một môi trường cụ thể.
+- Các nhà phát triển cần kiểm tra tính tương thích của môi trường thực thi (runtime) khi cấu hình hoặc cập nhật các hàm Lambda cùng các thành phần phụ thuộc (dependencies) của chúng. - Infrastructure as Code (IaC) giúp cho việc tái tạo và duy trì các tài nguyên trên nền tảng đám mây trở nên dễ dàng hơn. Diễn giả đã giới thiệu AWS CDK và AWS CloudFormation như những công cụ để định nghĩa cơ sở hạ tầng thông qua mã nguồn hoặc các mẫu (template).
+
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+1. **Sử dụng các tài nguyên học tập có cấu trúc.** AWS Skill Builder, Cloud Quest và các nhóm học tập cộng đồng là điểm khởi đầu thiết thực để phát triển các kỹ năng về điện toán đám mây.
+2. **Xem AI như một trợ lý phát triển.** AI có thể hỗ trợ lập kế hoạch, viết mã, đánh giá và kiểm thử, nhưng các nhà phát triển cần cung cấp bối cảnh và xác minh kết quả đầu ra do AI tạo ra.
+3. **Lựa chọn các dịch vụ AWS dựa trên yêu cầu thực tế.** Một dự án nên sử dụng các dịch vụ phù hợp với khối lượng công việc và mô hình truy cập của chính dự án đó, thay vì bổ sung thêm các dịch vụ khác mà không có nhu cầu rõ ràng.
+4. **Thiết kế cho cả phương thức làm việc đồng bộ và bất đồng bộ.** Việc chọn đúng mô hình giao tiếp có thể cải thiện khả năng phản hồi và giảm bớt các yêu cầu không cần thiết.
+5. **Áp dụng các biện pháp bảo mật và khả năng bảo trì ngay từ đầu.** Việc sử dụng các vai trò IAM với quyền hạn tối thiểu (least-privilege), quản lý cấu hình bảo mật, kiểm soát phiên bản và cơ sở hạ tầng dưới dạng mã (IaC) sẽ giúp hệ thống an toàn hơn và dễ bảo trì hơn.
+6. **Đo lường và rút kinh nghiệm từ những sai sót.** Lưu lượng yêu cầu bất ngờ hoặc các điểm nghẽn về cơ sở hạ tầng có thể bộc lộ những điểm yếu trong kiến ​​trúc, từ đó định hướng cho các cải tiến trong tương lai.
 
 ### Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+Các bài thuyết trình đã đưa ra những ý tưởng có thể áp dụng cho dự án trò chơi trực tuyến nhiều người chơi của nhóm tôi. Nội dung thảo luận về việc lựa chọn các dịch vụ dựa trên khối lượng công việc đặc biệt hữu ích khi quyết định cách sử dụng DynamoDB, Lambda cùng các dịch vụ phù hợp khác. Việc nắm rõ các mô hình giao tiếp trong trò chơi trước khi bổ sung thêm bất kỳ dịch vụ nào là rất quan trọng, bởi lẽ các thành phần tăng thêm có thể làm gia tăng cả độ phức tạp trong vận hành lẫn chi phí.
 
 ### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+Sự kiện này rất hữu ích vì nó kết hợp các tài nguyên học tập cơ bản với những trải nghiệm thực tiễn trong lĩnh vực kỹ thuật phần mềm và phát triển trên nền tảng đám mây. Các diễn giả không chỉ tập trung giải thích về các dịch vụ AWS, mà còn chia sẻ về những quyết định triển khai, các sai lầm đã mắc phải, cũng như những bài học rút ra từ các dự án thực tế. Điều này giúp người nghe dễ dàng liên hệ các nội dung trình bày với những thách thức thường gặp trong quá trình phát triển và triển khai ứng dụng.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+ ![1](/images/4-Events/4.1-Event_1/1.jpg)
+ 
+ ![2](/images/4-Events/4.1-Event_1/2.jpg)
