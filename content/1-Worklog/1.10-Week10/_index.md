@@ -30,7 +30,7 @@ pre: " <b> 1.10. </b> "
 * The authentication process and user redirection between AWS cognito and game worked as intended
 * Animation synchronization and updated graphic assets run normally.
 
-### Week 10 Achievements:
+### Week 10 Screenshots:
 
 ![Final Product](/images/1-Worklog/1.10-Week10/web_character.jpg)
 
